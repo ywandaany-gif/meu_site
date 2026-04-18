@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Nyna Studio Digital</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Arial';
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+}
+
+header {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+h1 {
+  font-size: 42px;
+}
+
+p {
+  color: #cbd5f5;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+}
+
+.card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 15px;
+  width: 260px;
+  text-align: center;
+  transition: 0.3s;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card h2 {
+  margin-bottom: 10px;
+}
+
+button {
+  margin-top: 10px;
+  background: linear-gradient(90deg, #22c55e, #4ade80);
+  border: none;
+  padding: 12px 20px;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #94a3b8;
+}
+
+#bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(34,197,94,0.7);
+}
+.instagram-box {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: rgba(30, 41, 59, 0.9);
+  padding: 10px 14px;
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  transition: 0.3s;
+}
+
+.instagram-box a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.instagram-box img {
+  width: 24px;
+  height: 24px;
+}
+
+.instagram-box:hover {
+  transform: scale(1.05);
+  background: rgba(225, 48, 108, 0.8);
+}
+
+
+</style>
+
+</head>
+<body>
+
+<header>
+  <h1> Studio Digital</h1>
+  <p>Cursos, arte digital e casos criminais interativos</p>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>📚 Cursos</h2>
+    <p>Aprenda do zero</p>
+    <button onclick="comprar('Curso de Vendas')">Comprar</button>
+  </div>
+
+  <div class="card">
+    <h2>🕵️ Caso Criminal pdf</h2>
+    <p>Resolva mistérios e teste sua mente</p>
+    <button onclick="comprar('Caso Criminal')">Comprar</button>
+  </div>
+
+  <div class="card">
+    <h2>🎨 Desenhos Digitais</h2>
+    <p>Pacotes exclusivos de arte</p>
+    <button onclick="comprar('Desenhos Digitais')">Comprar</button>
+  </div>
+
+  <div class="card">
+    <h2>👩🏻‍💻Home office</h2>
+    <p>Trabelhe no conforto de sua casa</p>
+    <button onclick="comprar ('Homme office')">Comprar</button>
+  </div>
+  <div class="card">
+    <h2>🎬Ediçao de videos e fotos</h2>
+    <p>Transformo seus vídeos e fotos</p>
+    <button onclick="comprar ('Ediçao')">Comprar</button>
+  </div>
+
+  <div class="card">
+    <h2>🚀criaçao de site</h2>
+    <p>crio sites para seu negocio</p>
+    <button onclick="comprar ('criaçao de site')">Comprar</button>
+  </div>
+
+
+</div>
+
+<footer>
+  © 2026 Studio Digital
+</footer>
+
+<script>
+function comprar(produto) {
+  let numero = "5569993926333"; // troca aqui
+  let mensagem = "Olá, quero comprar: " + produto;
+  let link = "https://wa.me/" + numero + "?text=" + encodeURIComponent(mensagem);
+  window.open(link, "_blank");
+}
+</script>
+
+<div class="instagram-box">
+  <a href="https://www.instagram.com/studio_digital26/" target="_blank">
+    <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram">
+    <span>@studio_digital26</span>
+  </a>
+</div>
+
+</body>
+<video autoplay muted loop id="bg-video">
+  <source src="video/13270197_1920_1080_100fps.mp4" type="video/mp4">
+</video>
+
+</html>
